@@ -1,3 +1,3 @@
-Преподавател: доц. д-р Димитър Минчев
-Електронна поща: dimitar.minchev@gmail.com 
-Личен блог: http://www.minchev.eu
+Assoc. Prof. Dimitar Minchev, PhD of Informatics,
+Burgas Free University, Faculty of Computer Science and Engineering. 
+email: dimitar.minchev@gmail.com, blog: http://www.minchev.eu
