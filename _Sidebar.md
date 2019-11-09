@@ -1,0 +1,1 @@
+![](https://github.com/dimitarminchev/ITCareer/wiki/ITCareer.png)
