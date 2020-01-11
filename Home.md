@@ -96,3 +96,11 @@
 4. Списъци
 5. Функции от по-висок ред
 6. Затваряне на състояние във функция
+
+# [Модул 12. Интернет Програмиране](12.-Интернет-Програмиране)
+1. ASP.NET Core Introduction
+2. Razor Views
+3. Application flow, Filters & Middleware
+4. Working with Data
+5. Web API
+6. Security and Identity
