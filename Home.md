@@ -104,3 +104,12 @@
 4. Working with Data
 5. Web API
 6. Security and Identity
+
+# [Модул 13. Софтуерно инженерство](13.-Софтуерно-инженерство)
+- Introduction
+- Working With Legacy Code
+- Version Control Systems
+- Software Requirements and Prototyping
+- Software Testing
+- Software Documentation
+- Software Development Processes
