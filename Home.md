@@ -106,12 +106,14 @@
 6. Security and Identity
 
 # [Модул 13. Софтуерно инженерство](wiki/13.-Софтуерно-инженерство)
-1. Въведение / Introduction]
+1. Въведение / Introduction
 2. Работа с наследен код / Working With Legacy Code
 3. Системи за контрол на версиите / Version Control Systems
 4. Софтуерни изисквания и създаване на прототипи / Software Requirements and Prototyping
 5. Тестване на софтуер / Software Testing
 6. Софтуерна документация / Software Documentation
 7. Процеси на разработка на софтуер / Software Development Processes
+
+_TODO: Модул 10 и Модул 13_
 
 _Последна актуализация: 18.12.2022_
